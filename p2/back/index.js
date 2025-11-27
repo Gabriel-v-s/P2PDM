@@ -22,7 +22,13 @@ const result = await fotoDoDia.get('/', {
 res.json(result.data);
 });
 
+
+
+
 //porta que sera usada
-const port = 3000; {
+const port = 3000; 
+{
     app.listen(port, () => console.log(`Servidor rodando na porta ${port}`));
 }
+
+
